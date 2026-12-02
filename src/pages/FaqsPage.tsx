@@ -5,6 +5,7 @@ import coverSystem from "../images/figma/faqs/cover_system.png";
 import coverShares from "../images/figma/faqs/cover_shares.png";
 import coverTrade from "../images/figma/faqs/cover_trade.png";
 import coverCitations from "../images/figma/faqs/cover_citations.png";
+import coverPreprint from "../images/figma/faqs/cover_preprint.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -63,6 +64,13 @@ const FAQS: Faq[] = [
       "Citations weighted by how many references the citing article has, so every article mints one total unit of citation, split evenly across its bibliography. Watch to learn more.",
     poster: coverCitations,
     video: `${VIDEO_BASE}Q3_Imani_Final.mp4`,
+  },
+  {
+    question: "Are articles on Liberata considered preprints?",
+    answer:
+      "Yes. Articles on Liberata start as preprints, and authors can optionally send them through peer review and replication on the same platform. Watch to learn more.",
+    poster: coverPreprint,
+    video: `${VIDEO_BASE}Q4_final.mp4`,
   },
 ];
 
