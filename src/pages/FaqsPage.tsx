@@ -7,6 +7,9 @@ import coverTrade from "../images/figma/faqs/cover_trade.png";
 import coverCitations from "../images/figma/faqs/cover_citations.png";
 import coverPreprint from "../images/figma/faqs/cover_preprint.png";
 import coverReplication from "../images/figma/faqs/cover_replication.png";
+import coverAdvantages from "../images/figma/faqs/cover_advantages.png";
+import coverReviewComments from "../images/figma/faqs/cover_review_comments.png";
+import coverSharePayout from "../images/figma/faqs/cover_share_payout.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -79,6 +82,27 @@ const FAQS: Faq[] = [
       "Yes. Completed replication reports, including the replicator's identity and contribution shares, are appended directly to the original article for readers to review. Watch to learn more.",
     poster: coverReplication,
     video: `${VIDEO_BASE}Q5_final.mp4`,
+  },
+  {
+    question: "What are the advantages of Liberata over other preprint systems?",
+    answer:
+      "Like other preprint platforms, Liberata lets authors share work before formal publication, but it also lets them pay for peer review and replication through its academic marketplaces to reach a status equivalent to publication in a diamond open access journal, with no editor or altruism required. Because quality controllers earn shares whose value depends on the work's ongoing impact, they are incentivized to make it more impactful, unlike traditional peer review. Watch to learn more.",
+    poster: coverAdvantages,
+    video: `${VIDEO_BASE}Q6_final.mp4`,
+  },
+  {
+    question: "Do readers have access to the peer review comments?",
+    answer:
+      "Yes. Every round of peer review, including the comments, the author's responses, and the updated article, is publicly viewable, along with each reviewer's anonymized credentials and shares paid, and a status indicator showing whether they accepted, requested revisions, or rejected the work. Watch to learn more.",
+    poster: coverReviewComments,
+    video: `${VIDEO_BASE}Q7_final.mp4`,
+  },
+  {
+    question: "When do peer reviewers actually get their shares?",
+    answer:
+      "Shares are paid out when peer review ends, in full to reviewers who accept the article, and to rejecting reviewers only if it is later retracted. Watch to learn more.",
+    poster: coverSharePayout,
+    video: `${VIDEO_BASE}Q8_final.mp4`,
   },
 ];
 
