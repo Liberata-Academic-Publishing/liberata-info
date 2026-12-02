@@ -63,6 +63,25 @@
   color: var(--neutral-800);
 }
 
+/* Matches ScripturaPage's .ScripturaSection-subtitle/.Scriptura-video —
+   dormant until the commented-out walkthrough section in MensuraPage.tsx
+   is uncommented. */
+.MensuraSection-subtitle {
+  margin: -20px 0 35px 0;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--neutral-700);
+  opacity: 0.9;
+}
+
+.Mensura-video {
+  display: block;
+  width: 100%;
+  border-radius: 16px;
+  aspect-ratio: 568 / 319;
+}
+
 .MensuraAnalytics {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -122,6 +141,11 @@
   .MensuraSection-title {
     font-size: 22px;
     margin-bottom: var(--title-gap-mobile);
+  }
+
+  .MensuraSection-subtitle {
+    font-size: 16px;
+    line-height: 1.5rem;
   }
 
   .MensuraAnalytics {
