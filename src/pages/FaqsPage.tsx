@@ -31,7 +31,7 @@ const FAQS: Faq[] = [
   {
     question: "How does peer review work?",
     answer:
-      "Peer review happens through Liberata's academic marketplaces. Authors trade shares in their work — credit on their paper — to other academics in exchange for peer review and replication services. Because reviewers own shares in the work they review, they are incentivized to make it genuinely better, not just to get the job done.",
+      "Peer review happens through Liberata's academic marketplaces. Authors trade shares in their work, which represent credit on their article, to other academics in exchange for peer review and replication services. Because reviewers own shares in the work they review, they are incentivized to make it genuinely better, not just to get the job done.",
   },
   {
     question: "Who can join?",
@@ -41,26 +41,26 @@ const FAQS: Faq[] = [
   {
     question: "Is it free to use?",
     answer:
-      "Yes. Liberata monetizes its academic metrics suite so that the academic literature remains free to read and publish for everyone — no publishing fees and no subscription fees.",
+      "Yes. Liberata monetizes its academic metrics suite so that the academic literature remains free to read and publish for everyone, with no publishing fees and no subscription fees.",
   },
   {
     question: "Are contribution shares financial assets?",
     answer:
-      "No. Contribution shares aren't tradable and don't generate profit or ownership. They measure intellectual participation. Watch to learn more.",
+      "No. Contribution shares are not tradable and do not generate profit or ownership. They measure intellectual participation. Watch to learn more.",
     poster: coverShares,
     video: `${VIDEO_BASE}Q1_Chloe_Final.mp4`,
   },
   {
-    question: "Can I trade my shares on papers?",
+    question: "Can I trade my shares on articles?",
     answer:
-      "Only in specific cases — between authors and peer reviewers, or between authors and replicators, as first-hand trades from the original owners. Watch to learn more.",
+      "Only in specific cases: between authors and peer reviewers, or between authors and replicators, as first-hand trades from the original owners. Watch to learn more.",
     poster: coverTrade,
     video: `${VIDEO_BASE}Q2_Dr_Brinson_Final.mp4`,
   },
   {
     question: "What are relative citations?",
     answer:
-      "Citations weighted by how many references the citing article has — so every article mints one total unit of citation, split evenly across its bibliography. Watch to learn more.",
+      "Citations weighted by how many references the citing article has, so every article mints one total unit of citation, split evenly across its bibliography. Watch to learn more.",
     poster: coverCitations,
     video: `${VIDEO_BASE}Q3_Imani_Final.mp4`,
   },
