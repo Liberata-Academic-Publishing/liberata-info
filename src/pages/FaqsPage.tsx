@@ -5,6 +5,11 @@ import coverSystem from "../images/figma/faqs/cover_system.png";
 import coverShares from "../images/figma/faqs/cover_shares.png";
 import coverTrade from "../images/figma/faqs/cover_trade.png";
 import coverCitations from "../images/figma/faqs/cover_citations.png";
+import coverPreprint from "../images/figma/faqs/cover_preprint.png";
+import coverReplication from "../images/figma/faqs/cover_replication.png";
+import coverAdvantages from "../images/figma/faqs/cover_advantages.png";
+import coverReviewComments from "../images/figma/faqs/cover_review_comments.png";
+import coverSharePayout from "../images/figma/faqs/cover_share_payout.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -31,7 +36,7 @@ const FAQS: Faq[] = [
   {
     question: "How does peer review work?",
     answer:
-      "Peer review happens through Liberata's academic marketplaces. Authors trade shares in their work — credit on their paper — to other academics in exchange for peer review and replication services. Because reviewers own shares in the work they review, they are incentivized to make it genuinely better, not just to get the job done.",
+      "Peer review happens through Liberata's academic marketplaces. Authors trade shares in their work, which represent credit on their article, to other academics in exchange for peer review and replication services. Because reviewers own shares in the work they review, they are incentivized to make it genuinely better, not just to get the job done.",
   },
   {
     question: "Who can join?",
@@ -41,28 +46,63 @@ const FAQS: Faq[] = [
   {
     question: "Is it free to use?",
     answer:
-      "Yes. Liberata monetizes its academic metrics suite so that the academic literature remains free to read and publish for everyone — no publishing fees and no subscription fees.",
+      "Yes. Liberata monetizes its academic metrics suite so that the academic literature remains free to read and publish for everyone, with no publishing fees and no subscription fees.",
   },
   {
     question: "Are contribution shares financial assets?",
     answer:
-      "No. Contribution shares aren't tradable and don't generate profit or ownership. They measure intellectual participation. Watch to learn more.",
+      "No. Contribution shares are not tradable and do not generate profit or ownership. They measure intellectual participation. Watch to learn more.",
     poster: coverShares,
     video: `${VIDEO_BASE}Q1_Chloe_Final.mp4`,
   },
   {
-    question: "Can I trade my shares on papers?",
+    question: "Can I trade my shares on articles?",
     answer:
-      "Only in specific cases — between authors and peer reviewers, or between authors and replicators, as first-hand trades from the original owners. Watch to learn more.",
+      "Only in specific cases: between authors and peer reviewers, or between authors and replicators, as first-hand trades from the original owners. Watch to learn more.",
     poster: coverTrade,
     video: `${VIDEO_BASE}Q2_Dr_Brinson_Final.mp4`,
   },
   {
     question: "What are relative citations?",
     answer:
-      "Citations weighted by how many references the citing article has — so every article mints one total unit of citation, split evenly across its bibliography. Watch to learn more.",
+      "Citations weighted by how many references the citing article has, so every article mints one total unit of citation, split evenly across its bibliography. Watch to learn more.",
     poster: coverCitations,
     video: `${VIDEO_BASE}Q3_Imani_Final.mp4`,
+  },
+  {
+    question: "Are articles on Liberata considered preprints?",
+    answer:
+      "Yes. Articles on Liberata start as preprints, and authors can optionally send them through peer review and replication on the same platform. Watch to learn more.",
+    poster: coverPreprint,
+    video: `${VIDEO_BASE}Q4_final.mp4`,
+  },
+  {
+    question: "Do readers have access to replication results?",
+    answer:
+      "Yes. Completed replication reports, including the replicator's identity and contribution shares, are appended directly to the original article for readers to review. Watch to learn more.",
+    poster: coverReplication,
+    video: `${VIDEO_BASE}Q5_final.mp4`,
+  },
+  {
+    question: "What are the advantages of Liberata over other preprint systems?",
+    answer:
+      "Like other preprint platforms, Liberata lets authors share work before formal publication, but it also lets them pay for peer review and replication through its academic marketplaces to reach a status equivalent to publication in a diamond open access journal, with no editor or altruism required. Because quality controllers earn shares whose value depends on the work's ongoing impact, they are incentivized to make it more impactful, unlike traditional peer review. Watch to learn more.",
+    poster: coverAdvantages,
+    video: `${VIDEO_BASE}Q6_final.mp4`,
+  },
+  {
+    question: "Do readers have access to the peer review comments?",
+    answer:
+      "Yes. Every round of peer review, including the comments, the author's responses, and the updated article, is publicly viewable, along with each reviewer's anonymized credentials and shares paid, and a status indicator showing whether they accepted, requested revisions, or rejected the work. Watch to learn more.",
+    poster: coverReviewComments,
+    video: `${VIDEO_BASE}Q7_final.mp4`,
+  },
+  {
+    question: "When do peer reviewers actually get their shares?",
+    answer:
+      "Shares are paid out when peer review ends, in full to reviewers who accept the article, and to rejecting reviewers only if it is later retracted. Watch to learn more.",
+    poster: coverSharePayout,
+    video: `${VIDEO_BASE}Q8_final.mp4`,
   },
 ];
 

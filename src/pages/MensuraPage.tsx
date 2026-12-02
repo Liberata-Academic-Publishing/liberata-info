@@ -36,10 +36,17 @@ import demoCohorts3 from "../images/figma/mensura/demo_cohorts_3.png";
 import demoCohorts4 from "../images/figma/mensura/demo_cohorts_4.png";
 import demoCohorts5 from "../images/figma/mensura/demo_cohorts_5.png";
 import demoCohorts6 from "../images/figma/mensura/demo_cohorts_6.png";
+import walkthroughPoster from "../images/figma/mensura/cover_walkthrough.jpg";
 import "../App.css";
 import "./MensuraPage.css";
 
 const MENSURA_URL = "https://mensura.liberata.app";
+
+// Served from the liberata-overview-videos R2 bucket, same as ScripturaPage.tsx
+// and FaqsPage.tsx. The file does not need to exist yet: the poster shows
+// until it does, same as the FAQ video entries.
+const VIDEO_BASE = "https://pub-c93f131df06d44f88212bf9bdb396d2c.r2.dev/";
+const WALKTHROUGH_VIDEO = `${VIDEO_BASE}Mensura_Walkthrough_v1.mp4`;
 
 const FEATURES: ShowcaseFeature[] = [
   {
@@ -137,6 +144,23 @@ function MensuraPage() {
       </div>
 
       <div className="MensuraBody">
+        {/* Same pattern as ScripturaPage.tsx. The video file does not need to
+            exist at WALKTHROUGH_VIDEO yet: the poster shows until it does,
+            same as the FAQ video entries. */}
+        <div className="MensuraSection" id="walkthrough">
+          <div className="section-heading">Overview</div>
+          <h2 className="MensuraSection-title">Watch how Mensura works</h2>
+          <p className="MensuraSection-subtitle">A walkthrough of every feature</p>
+          <video
+            className="Mensura-video"
+            src={WALKTHROUGH_VIDEO}
+            poster={walkthroughPoster}
+            controls
+            playsInline
+            preload="none"
+          />
+        </div>
+
         <div className="MensuraSection">
           <div className="section-heading">Features</div>
           <h2 className="MensuraSection-title">Unified power tool for inspecting, comparing, charting, and grouping all academic entities</h2>
