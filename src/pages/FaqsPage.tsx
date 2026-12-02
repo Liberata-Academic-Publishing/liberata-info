@@ -6,6 +6,7 @@ import coverShares from "../images/figma/faqs/cover_shares.png";
 import coverTrade from "../images/figma/faqs/cover_trade.png";
 import coverCitations from "../images/figma/faqs/cover_citations.png";
 import coverPreprint from "../images/figma/faqs/cover_preprint.png";
+import coverReplication from "../images/figma/faqs/cover_replication.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -71,6 +72,13 @@ const FAQS: Faq[] = [
       "Yes. Articles on Liberata start as preprints, and authors can optionally send them through peer review and replication on the same platform. Watch to learn more.",
     poster: coverPreprint,
     video: `${VIDEO_BASE}Q4_final.mp4`,
+  },
+  {
+    question: "Do readers have access to replication results?",
+    answer:
+      "Yes. Completed replication reports, including the replicator's identity and contribution shares, are appended directly to the original article for readers to review. Watch to learn more.",
+    poster: coverReplication,
+    video: `${VIDEO_BASE}Q5_final.mp4`,
   },
 ];
 
