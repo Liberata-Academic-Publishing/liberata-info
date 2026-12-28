@@ -10,6 +10,10 @@ import coverReplication from "../images/figma/faqs/cover_replication.png";
 import coverAdvantages from "../images/figma/faqs/cover_advantages.png";
 import coverReviewComments from "../images/figma/faqs/cover_review_comments.png";
 import coverSharePayout from "../images/figma/faqs/cover_share_payout.png";
+import coverReviewerIncentives from "../images/figma/faqs/cover_reviewer_incentives.png";
+import coverEntities from "../images/figma/faqs/cover_entities.png";
+import coverReviewPrice from "../images/figma/faqs/cover_review_price.png";
+import coverLowOffer from "../images/figma/faqs/cover_low_offer.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -103,6 +107,34 @@ const FAQS: Faq[] = [
       "Shares are paid out when peer review ends, in full to reviewers who accept the article, and to rejecting reviewers only if it is later retracted. Watch to learn more.",
     poster: coverSharePayout,
     video: `${VIDEO_BASE}Q8_final.mp4`,
+  },
+  {
+    question: "What prevents peer reviewers from going easy on every paper to collect shares as fast as possible?",
+    answer:
+      "Because a reviewer's Academic Capital depends on how well the paper performs, rushing through reviews hurts their own payoff. Retractions, a public reliability rating, and reader-voted comment helpfulness further penalize rubber-stamping or unhelpful reviews. Watch to learn more.",
+    poster: coverReviewerIncentives,
+    video: `${VIDEO_BASE}Q9_final.mp4`,
+  },
+  {
+    question: "What entities do Liberata's metrics apply to?",
+    answer:
+      "An entity is any set of contribution shares on papers, such as a person, institution, academic field, publication, region, cohort, or time period. Most of Liberata's metrics, including those for impact, diversification, and risk, extend naturally to all entities. Watch to learn more.",
+    poster: coverEntities,
+    video: `${VIDEO_BASE}Q10_final.mp4`,
+  },
+  {
+    question: "Who decides the price for peer reviews and replications?",
+    answer:
+      "The author and the quality controller decide the price between themselves, so it reflects the value and opportunity cost of making the work more validated and trustworthy. No editor matches reviewers or replicators to manuscripts, and no altruism is required. Watch to learn more.",
+    poster: coverReviewPrice,
+    video: `${VIDEO_BASE}Q11_final.mp4`,
+  },
+  {
+    question: "What happens if an author offers too few shares for peer review or replication?",
+    answer:
+      "Market mechanics correct this in two ways: authors can edit a solicitation, including the shares offered, before any peer reviewers or replicators are confirmed, and peer reviewers and replicators can counteroffer with a different price. Watch to learn more.",
+    poster: coverLowOffer,
+    video: `${VIDEO_BASE}Q12_final.mp4`,
   },
 ];
 
