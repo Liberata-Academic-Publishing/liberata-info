@@ -14,6 +14,7 @@ import coverReviewerIncentives from "../images/figma/faqs/cover_reviewer_incenti
 import coverEntities from "../images/figma/faqs/cover_entities.png";
 import coverReviewPrice from "../images/figma/faqs/cover_review_price.png";
 import coverLowOffer from "../images/figma/faqs/cover_low_offer.png";
+import coverWhatIsLiberata from "../images/figma/faqs/cover_what_is_liberata.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -35,7 +36,9 @@ const FAQS: Faq[] = [
   {
     question: "What is Liberata?",
     answer:
-      "Liberata is an open access academic publishing platform that uses game theory to align incentives between academic stakeholders, and graph theory to measure the impact, behavior, and health of academic entities. It replaces authorship positions with contribution shares so that all academic contributors are rewarded fairly.",
+      "Liberata is an open access academic publishing platform that uses game theory to align incentives between academic stakeholders, and graph theory to measure the impact, behavior, and health of academic entities. It replaces authorship positions with contribution shares so that all academic contributors are rewarded fairly. Watch to learn more.",
+    poster: coverWhatIsLiberata,
+    video: `${VIDEO_BASE}AP-16_final.mp4`,
   },
   {
     question: "How does peer review work?",
