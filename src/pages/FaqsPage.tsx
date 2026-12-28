@@ -138,6 +138,71 @@ const FAQS: Faq[] = [
   },
 ];
 
+
+// Thematic categories, in natural learning order. Each entry lists its
+// questions by their existing titles, so every FAQ keeps its own answer,
+// poster, and video. A category with no published FAQs yet (currently
+// Sustainability & Scalability) is left out of the page and the rail until
+// its first question is added here.
+type FaqCategory = {
+  id: string;
+  title: string;
+  questions: string[];
+};
+
+const FAQ_CATEGORIES: FaqCategory[] = [
+  {
+    id: "faq-access-publishing",
+    title: "Access & Publishing",
+    questions: [
+      "What is Liberata?",
+      "Who can join?",
+      "Is it free to use?",
+      "Are articles on Liberata considered preprints?",
+      "What are the advantages of Liberata over other preprint systems?",
+      "How does peer review work?",
+      "Do readers have access to the peer review comments?",
+      "Do readers have access to replication results?",
+    ],
+  },
+  {
+    id: "faq-incentive-mechanisms",
+    title: "Incentive Mechanisms",
+    questions: [
+      "Are contribution shares financial assets?",
+      "Can I trade my shares on articles?",
+      "Who decides the price for peer reviews and replications?",
+      "What happens if an author offers too few shares for peer review or replication?",
+      "When do peer reviewers actually get their shares?",
+      "What prevents peer reviewers from going easy on every paper to collect shares as fast as possible?",
+    ],
+  },
+  {
+    id: "faq-scientometrics",
+    title: "Scientometrics",
+    questions: [
+      "What are relative citations?",
+      "What entities do Liberata's metrics apply to?",
+    ],
+  },
+  {
+    id: "faq-sustainability-scalability",
+    title: "Sustainability & Scalability",
+    questions: [],
+  },
+];
+
+const FAQ_BY_QUESTION = new Map(FAQS.map((faq) => [faq.question, faq]));
+
+const VISIBLE_CATEGORIES = FAQ_CATEGORIES.map((category) => ({
+  ...category,
+  faqs: category.questions.map((question) => {
+    const faq = FAQ_BY_QUESTION.get(question);
+    if (!faq) throw new Error(`FAQ category "${category.title}" lists an unknown question: ${question}`);
+    return faq;
+  }),
+})).filter((category) => category.faqs.length > 0);
+
 // Until a video URL exists the still stands in for it, so the row still shows
 // what the answer looks like rather than an empty player.
 function AnswerMedia({ faq }: { faq: Faq }) {
@@ -165,34 +230,64 @@ function FaqRow({ faq, open, onToggle }: { faq: Faq; open: boolean; onToggle: ()
 }
 
 function FaqsPage() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  // Keyed by question text so regrouping or reordering never changes which row is open.
+  const [openQuestion, setOpenQuestion] = useState<string | null>(null);
 
   useEffect(() => {
     const sections = [
       { sectionId: "the-liberata-system", navId: "system-nav" },
       { sectionId: "faq", navId: "faq-nav" },
+      ...VISIBLE_CATEGORIES.map((category) => ({
+        sectionId: category.id,
+        navId: `${category.id}-nav`,
+      })),
     ];
-    let active: Element | null = null;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const nav = document.getElementById(
-            sections.find((s) => s.sectionId === entry.target.id)?.navId ?? ""
-          );
-          if (!nav) return;
-          active?.classList.remove("section-active");
-          nav.classList.add("section-active");
-          active = nav;
-        });
-      },
-      { threshold: 0.6 }
-    );
+
+    // The active rail link is the last section whose top has scrolled past a
+    // line just below the fixed header. Category blocks can be taller than the
+    // viewport, so this stays reliable where an intersection-ratio threshold
+    // would not; the observer (plus scroll/resize) just decides when to recheck.
+    const updateActive = () => {
+      const line = 140;
+      let current = sections[0];
+      for (const section of sections) {
+        const el = document.getElementById(section.sectionId);
+        if (el && el.getBoundingClientRect().top <= line) current = section;
+      }
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      if (atBottom) current = sections[sections.length - 1];
+
+      const currentIsCategory = VISIBLE_CATEGORIES.some((c) => c.id === current.sectionId);
+      sections.forEach(({ sectionId, navId }) => {
+        const nav = document.getElementById(navId);
+        if (!nav) return;
+        const isCurrent = sectionId === current.sectionId;
+        // Keep "FAQ" lit while one of its categories is the current section.
+        const isParent = sectionId === "faq" && currentIsCategory;
+        nav.classList.toggle("section-active", isCurrent);
+        nav.classList.toggle("is-parent-active", isParent);
+        if (isCurrent) nav.setAttribute("aria-current", "location");
+        else nav.removeAttribute("aria-current");
+      });
+    };
+
+    const observer = new IntersectionObserver(updateActive, {
+      rootMargin: "-140px 0px -40% 0px",
+      threshold: [0, 1],
+    });
     sections.forEach(({ sectionId }) => {
       const el = document.getElementById(sectionId);
       if (el) observer.observe(el);
     });
-    return () => observer.disconnect();
+    window.addEventListener("scroll", updateActive, { passive: true });
+    window.addEventListener("resize", updateActive);
+    updateActive();
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", updateActive);
+      window.removeEventListener("resize", updateActive);
+    };
   }, []);
 
   return (
@@ -223,13 +318,22 @@ function FaqsPage() {
           <section className="Faqs-section" id="faq">
             <div className="section-heading">Frequently Asked Questions</div>
             <div className="Faqs-list">
-              {FAQS.map((faq, i) => (
-                <FaqRow
-                  key={faq.question}
-                  faq={faq}
-                  open={openIndex === i}
-                  onToggle={() => setOpenIndex(openIndex === i ? null : i)}
-                />
+              {VISIBLE_CATEGORIES.map((category) => (
+                <div className="Faqs-category" id={category.id} key={category.id}>
+                  <h3 className="Faqs-category-heading">{category.title}</h3>
+                  <div className="Faqs-category-rows">
+                    {category.faqs.map((faq) => (
+                      <FaqRow
+                        key={faq.question}
+                        faq={faq}
+                        open={openQuestion === faq.question}
+                        onToggle={() =>
+                          setOpenQuestion(openQuestion === faq.question ? null : faq.question)
+                        }
+                      />
+                    ))}
+                  </div>
+                </div>
               ))}
             </div>
           </section>
@@ -239,6 +343,13 @@ function FaqsPage() {
         <nav className="Faqs-rail" aria-label="On this page">
           <a href="#the-liberata-system" id="system-nav">The Liberata System</a>
           <a href="#faq" id="faq-nav">FAQ</a>
+          <div className="Faqs-rail-categories">
+            {VISIBLE_CATEGORIES.map((category) => (
+              <a href={`#${category.id}`} id={`${category.id}-nav`} key={category.id}>
+                {category.title}
+              </a>
+            ))}
+          </div>
         </nav>
       </div>
     </div>

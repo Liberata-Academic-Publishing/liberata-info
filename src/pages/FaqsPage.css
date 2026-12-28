@@ -80,6 +80,33 @@
   margin-top: 40px;
 }
 
+/* Thematic category blocks inside the FAQ list. Later blocks get a generous
+   gap above them; the first sits directly under the section heading. */
+.Faqs-category {
+  width: 100%;
+  margin-top: 44px;
+  /* anchor jumps clear the fixed header (same idea as .Faqs-section) */
+  scroll-margin-top: 100px;
+}
+
+.Faqs-category:first-child {
+  margin-top: 0;
+}
+
+/* Subheading under "Frequently Asked Questions": same accent as
+   .section-heading, one step smaller so the hierarchy stays clear. */
+.Faqs-category-heading {
+  margin: 0 0 4px 0;
+  color: #4F70D8;
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.Faqs-category-rows {
+  width: 100%;
+}
+
 .Faqs-row {
   border-bottom: 1.25px solid #e5e7eb;
 }
@@ -91,7 +118,7 @@
      it holds, so a 2-line question visually overflows past where the
      padding-bottom actually starts and collides with the answer below */
   height: auto;
-  padding: 40px 0;
+  padding: 20px 0;
   display: flex;
   gap: 20px;
   align-items: center;
@@ -125,14 +152,14 @@
    right gap for a one-line question and let the answer creep up into a
    wrapped second line). */
 .Faqs-row.is-open .Faqs-question {
-  padding-bottom: 20px;
+  padding-bottom: 14px;
 }
 
 .Faqs-answer {
   display: flex;
   flex-direction: column;
   gap: 15px;
-  padding: 0 0 40px 0;
+  padding: 0 0 28px 0;
 }
 
 .Faqs-answer p {
@@ -182,6 +209,27 @@
   text-decoration: none !important;
 }
 
+/* Nested category links, indented under "FAQ" with a light guide line. */
+.Faqs-rail-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: -8px;
+  padding-left: 16px;
+  border-left: 1.25px solid #e5e7eb;
+}
+
+.Faqs-rail .Faqs-rail-categories a {
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+/* "FAQ" stays in the darker text color while one of its categories is active,
+   so the hierarchy reads without two links competing in the brand color. */
+.Faqs-rail a.is-parent-active {
+  color: var(--neutral-800);
+}
+
 @media (max-width: 899px) {
   .FaqsBody {
     /* matches the site-wide mobile body padding (Textura, Norma, Mensura,
@@ -228,8 +276,20 @@
     margin-top: var(--eyebrow-gap);
   }
 
+  .Faqs-category {
+    margin-top: 32px;
+  }
+
+  .Faqs-category:first-child {
+    margin-top: 0;
+  }
+
+  .Faqs-category-heading {
+    font-size: 1rem;
+  }
+
   .Faqs-question {
-    padding: 28px 0;
+    padding: 16px 0;
     font-size: 16px;
     line-height: 1.5rem;
     gap: 16px;
@@ -238,11 +298,11 @@
   /* mirrors the desktop fix — real padding, not a fixed negative margin,
      so a wrapped question doesn't overlap the answer */
   .Faqs-row.is-open .Faqs-question {
-    padding-bottom: 16px;
+    padding-bottom: 12px;
   }
 
   .Faqs-answer {
-    padding-bottom: 28px;
+    padding-bottom: 20px;
   }
 
   .Faqs-answer p {
