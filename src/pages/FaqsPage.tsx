@@ -16,6 +16,7 @@ import coverReviewPrice from "../images/figma/faqs/cover_review_price.png";
 import coverLowOffer from "../images/figma/faqs/cover_low_offer.png";
 import coverWhatIsLiberata from "../images/figma/faqs/cover_what_is_liberata.png";
 import coverWhoCanJoin from "../images/figma/faqs/cover_who_can_join.png";
+import coverIsItFreeToUse from "../images/figma/faqs/cover_is_it_free_to_use.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -56,7 +57,9 @@ const FAQS: Faq[] = [
   {
     question: "Is it free to use?",
     answer:
-      "Yes. Liberata monetizes its academic metrics suite so that the academic literature remains free to read and publish for everyone, with no publishing fees and no subscription fees.",
+      "Yes. Liberata monetizes its academic metrics suite so that the academic literature remains free to read and publish for everyone, with no publishing fees and no subscription fees. Watch to learn more.",
+    poster: coverIsItFreeToUse,
+    video: `${VIDEO_BASE}AP-18_final.mp4`,
   },
   {
     question: "Are contribution shares financial assets?",
