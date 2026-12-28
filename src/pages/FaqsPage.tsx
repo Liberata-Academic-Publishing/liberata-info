@@ -15,6 +15,7 @@ import coverEntities from "../images/figma/faqs/cover_entities.png";
 import coverReviewPrice from "../images/figma/faqs/cover_review_price.png";
 import coverLowOffer from "../images/figma/faqs/cover_low_offer.png";
 import coverWhatIsLiberata from "../images/figma/faqs/cover_what_is_liberata.png";
+import coverWhoCanJoin from "../images/figma/faqs/cover_who_can_join.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -48,7 +49,9 @@ const FAQS: Faq[] = [
   {
     question: "Who can join?",
     answer:
-      "Any academic researcher can join. Early access is open to researchers across all disciplines. Sign up with your institutional email through the early access form.",
+      "Any researcher can join Liberata with an institutional email, including from private research labs or companies. Researchers with an ORCID iD are verified automatically. Without an ORCID iD, the affiliated institution may need to be verified first. Watch to learn more.",
+    poster: coverWhoCanJoin,
+    video: `${VIDEO_BASE}AP-17_final.mp4`,
   },
   {
     question: "Is it free to use?",
