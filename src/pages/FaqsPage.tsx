@@ -57,84 +57,84 @@ const FAQS: Faq[] = [
     answer:
       "No. Contribution shares are not tradable and do not generate profit or ownership. They measure intellectual participation. Watch to learn more.",
     poster: coverShares,
-    video: `${VIDEO_BASE}Q1_Chloe_Final.mp4`,
+    video: `${VIDEO_BASE}IM-01_final.mp4`,
   },
   {
     question: "Can I trade my shares on articles?",
     answer:
       "Only in specific cases: between authors and peer reviewers, or between authors and replicators, as first-hand trades from the original owners. Watch to learn more.",
     poster: coverTrade,
-    video: `${VIDEO_BASE}Q2_Dr_Brinson_Final.mp4`,
+    video: `${VIDEO_BASE}IM-03_final.mp4`,
   },
   {
     question: "What are relative citations?",
     answer:
       "Citations weighted by how many references the citing article has, so every article mints one total unit of citation, split evenly across its bibliography. Watch to learn more.",
     poster: coverCitations,
-    video: `${VIDEO_BASE}Q3_Imani_Final.mp4`,
+    video: `${VIDEO_BASE}SM-01_final.mp4`,
   },
   {
     question: "Are articles on Liberata considered preprints?",
     answer:
       "Yes. Articles on Liberata start as preprints, and authors can optionally send them through peer review and replication on the same platform. Watch to learn more.",
     poster: coverPreprint,
-    video: `${VIDEO_BASE}Q4_final.mp4`,
+    video: `${VIDEO_BASE}AP-01_final.mp4`,
   },
   {
     question: "Do readers have access to replication results?",
     answer:
       "Yes. Completed replication reports, including the replicator's identity and contribution shares, are appended directly to the original article for readers to review. Watch to learn more.",
     poster: coverReplication,
-    video: `${VIDEO_BASE}Q5_final.mp4`,
+    video: `${VIDEO_BASE}AP-11_final.mp4`,
   },
   {
     question: "What are the advantages of Liberata over other preprint systems?",
     answer:
       "Like other preprint platforms, Liberata lets authors share work before formal publication, but it also lets them pay for peer review and replication through its academic marketplaces to reach a status equivalent to publication in a diamond open access journal, with no editor or altruism required. Because quality controllers earn shares whose value depends on the work's ongoing impact, they are incentivized to make it more impactful, unlike traditional peer review. Watch to learn more.",
     poster: coverAdvantages,
-    video: `${VIDEO_BASE}Q6_final.mp4`,
+    video: `${VIDEO_BASE}AP-02_final.mp4`,
   },
   {
     question: "Do readers have access to the peer review comments?",
     answer:
       "Yes. Every round of peer review, including the comments, the author's responses, and the updated article, is publicly viewable, along with each reviewer's anonymized credentials and shares paid, and a status indicator showing whether they accepted, requested revisions, or rejected the work. Watch to learn more.",
     poster: coverReviewComments,
-    video: `${VIDEO_BASE}Q7_final.mp4`,
+    video: `${VIDEO_BASE}AP-10_final.mp4`,
   },
   {
     question: "When do peer reviewers actually get their shares?",
     answer:
       "Shares are paid out when peer review ends, in full to reviewers who accept the article, and to rejecting reviewers only if it is later retracted. Watch to learn more.",
     poster: coverSharePayout,
-    video: `${VIDEO_BASE}Q8_final.mp4`,
+    video: `${VIDEO_BASE}IM-08_final.mp4`,
   },
   {
     question: "What prevents peer reviewers from going easy on every paper to collect shares as fast as possible?",
     answer:
       "Because a reviewer's Academic Capital depends on how well the paper performs, rushing through reviews hurts their own payoff. Retractions, a public reliability rating, and reader-voted comment helpfulness further penalize rubber-stamping or unhelpful reviews. Watch to learn more.",
     poster: coverReviewerIncentives,
-    video: `${VIDEO_BASE}Q9_final.mp4`,
+    video: `${VIDEO_BASE}IM-10_final.mp4`,
   },
   {
     question: "What entities do Liberata's metrics apply to?",
     answer:
       "An entity is any set of contribution shares on papers, such as a person, institution, academic field, publication, region, cohort, or time period. Most of Liberata's metrics, including those for impact, diversification, and risk, extend naturally to all entities. Watch to learn more.",
     poster: coverEntities,
-    video: `${VIDEO_BASE}Q10_final.mp4`,
+    video: `${VIDEO_BASE}SM-04_final.mp4`,
   },
   {
     question: "Who decides the price for peer reviews and replications?",
     answer:
       "The author and the quality controller decide the price between themselves, so it reflects the value and opportunity cost of making the work more validated and trustworthy. No editor matches reviewers or replicators to manuscripts, and no altruism is required. Watch to learn more.",
     poster: coverReviewPrice,
-    video: `${VIDEO_BASE}Q11_final.mp4`,
+    video: `${VIDEO_BASE}IM-05_final.mp4`,
   },
   {
     question: "What happens if an author offers too few shares for peer review or replication?",
     answer:
       "Market mechanics correct this in two ways: authors can edit a solicitation, including the shares offered, before any peer reviewers or replicators are confirmed, and peer reviewers and replicators can counteroffer with a different price. Watch to learn more.",
     poster: coverLowOffer,
-    video: `${VIDEO_BASE}Q12_final.mp4`,
+    video: `${VIDEO_BASE}IM-06_final.mp4`,
   },
 ];
 
