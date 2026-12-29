@@ -17,6 +17,7 @@ import coverLowOffer from "../images/figma/faqs/cover_low_offer.png";
 import coverWhatIsLiberata from "../images/figma/faqs/cover_what_is_liberata.png";
 import coverWhoCanJoin from "../images/figma/faqs/cover_who_can_join.png";
 import coverIsItFreeToUse from "../images/figma/faqs/cover_is_it_free_to_use.png";
+import coverHowDoesPeerReviewWork from "../images/figma/faqs/cover_how_does_peer_review_work.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -45,7 +46,9 @@ const FAQS: Faq[] = [
   {
     question: "How does peer review work?",
     answer:
-      "Peer review happens through Liberata's academic marketplaces. Authors trade shares in their work, which represent credit on their article, to other academics in exchange for peer review and replication services. Because reviewers own shares in the work they review, they are incentivized to make it genuinely better, not just to get the job done.",
+      "Peer review happens through Liberata's academic marketplaces. Authors trade shares in their work, which represent credit on their article, to other academics in exchange for peer review and replication services. Because reviewers own shares in the work they review, they are incentivized to make it genuinely better, not just to get the job done. Watch to learn more.",
+    poster: coverHowDoesPeerReviewWork,
+    video: `${VIDEO_BASE}AP-19_final.mp4`,
   },
   {
     question: "Who can join?",
