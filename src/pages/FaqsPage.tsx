@@ -14,6 +14,10 @@ import coverReviewerIncentives from "../images/figma/faqs/cover_reviewer_incenti
 import coverEntities from "../images/figma/faqs/cover_entities.png";
 import coverReviewPrice from "../images/figma/faqs/cover_review_price.png";
 import coverLowOffer from "../images/figma/faqs/cover_low_offer.png";
+import coverWhatIsLiberata from "../images/figma/faqs/cover_what_is_liberata.png";
+import coverWhoCanJoin from "../images/figma/faqs/cover_who_can_join.png";
+import coverIsItFreeToUse from "../images/figma/faqs/cover_is_it_free_to_use.png";
+import coverHowDoesPeerReviewWork from "../images/figma/faqs/cover_how_does_peer_review_work.png";
 import "../App.css";
 import "./FaqsPage.css";
 
@@ -35,22 +39,30 @@ const FAQS: Faq[] = [
   {
     question: "What is Liberata?",
     answer:
-      "Liberata is an open access academic publishing platform that uses game theory to align incentives between academic stakeholders, and graph theory to measure the impact, behavior, and health of academic entities. It replaces authorship positions with contribution shares so that all academic contributors are rewarded fairly.",
+      "Liberata is an open access academic publishing platform that uses game theory to align incentives between academic stakeholders, and graph theory to measure the impact, behavior, and health of academic entities. It replaces authorship positions with contribution shares so that all academic contributors are rewarded fairly. Watch to learn more.",
+    poster: coverWhatIsLiberata,
+    video: `${VIDEO_BASE}AP-16_final.mp4`,
   },
   {
     question: "How does peer review work?",
     answer:
-      "Peer review happens through Liberata's academic marketplaces. Authors trade shares in their work, which represent credit on their article, to other academics in exchange for peer review and replication services. Because reviewers own shares in the work they review, they are incentivized to make it genuinely better, not just to get the job done.",
+      "Peer review happens through Liberata's academic marketplaces. Authors trade shares in their work, which represent credit on their article, to other academics in exchange for peer review and replication services. Because reviewers own shares in the work they review, they are incentivized to make it genuinely better, not just to get the job done. Watch to learn more.",
+    poster: coverHowDoesPeerReviewWork,
+    video: `${VIDEO_BASE}AP-19_final.mp4`,
   },
   {
     question: "Who can join?",
     answer:
-      "Any academic researcher can join. Early access is open to researchers across all disciplines. Sign up with your institutional email through the early access form.",
+      "Any researcher can join Liberata with an institutional email, including from private research labs or companies. Researchers with an ORCID iD are verified automatically. Without an ORCID iD, the affiliated institution may need to be verified first. Watch to learn more.",
+    poster: coverWhoCanJoin,
+    video: `${VIDEO_BASE}AP-17_final.mp4`,
   },
   {
     question: "Is it free to use?",
     answer:
-      "Yes. Liberata monetizes its academic metrics suite so that the academic literature remains free to read and publish for everyone, with no publishing fees and no subscription fees.",
+      "Yes. Liberata monetizes its academic metrics suite so that the academic literature remains free to read and publish for everyone, with no publishing fees and no subscription fees. Watch to learn more.",
+    poster: coverIsItFreeToUse,
+    video: `${VIDEO_BASE}AP-18_final.mp4`,
   },
   {
     question: "Are contribution shares financial assets?",
